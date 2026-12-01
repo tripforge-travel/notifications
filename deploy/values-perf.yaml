@@ -1,7 +1,7 @@
 # perf environment (namespace tripforge-customer).
 image:
   repository: __ECR_REGISTRY__/tripforge/notifications
-  tag: 0.1.0-402a975
+  tag: 0.1.0-604a8f2
 replicas: 2
 resources:
   requests:
