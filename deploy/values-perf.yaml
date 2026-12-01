@@ -11,7 +11,7 @@ resources:
     memory: 1Gi
 env:
   DB_HOST: assay-perf.cbgo4msoq86y.us-east-2.rds.amazonaws.com
-  DB_NAME: notifications_perf
+  DB_NAME: tripforge_notifications
 secrets:
   - {env: DB_USERNAME, key: tripforge/perf/notifications/db, property: username}
   - {env: DB_PASSWORD, key: tripforge/perf/notifications/db, property: password}
