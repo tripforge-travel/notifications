@@ -10,7 +10,8 @@ resources:
   limits:
     memory: 1Gi
 env:
-  DB_HOST: assay-perf.cbgo4msoq86y.us-east-2.rds.amazonaws.com
+  # the perf database through the platform team's RDS Proxy
+  DB_HOST: tripforge-perf.proxy-cbgo4msoq86y.us-east-2.rds.amazonaws.com
   DB_NAME: tripforge_notifications
 secrets:
   - {env: DB_USERNAME, key: tripforge/perf/notifications/db, property: username}
